@@ -1,5 +1,6 @@
-﻿# 출처: https://datalaw.kr/sanctions/ · 수집일 2026-11-23 · 결정문에서 기계 추출한 요약으로 정확성을 보증하지 않습니다. 근거로 쓰기 전에 결정문 원문을 확인하십시오 · 마지막 열 coverage_status = 심층 라벨(https://datalaw.kr/decision-labels/)과 안건번호 대조 결과(in_labels·not_in_labels — https://datalaw.kr/data/coverage.json) · 정정 요청: hyunsub.lee@datalaw.kr
+﻿# 출처: https://datalaw.kr/sanctions/ · 수집일 2026-11-30 · 결정문에서 기계 추출한 요약으로 정확성을 보증하지 않습니다. 근거로 쓰기 전에 결정문 원문을 확인하십시오 · 마지막 열 coverage_status = 심층 라벨(https://datalaw.kr/decision-labels/)과 안건번호 대조 결과(in_labels·not_in_labels — https://datalaw.kr/data/coverage.json) · 정정 요청: hyunsub.lee@datalaw.kr
 의결일,안건번호,사건번호,의결주체,피심인,위반조문,처분,과징금(원),과태료(원),행 주소,원문 게시물,coverage_status
+2026-11-11,제2026-222-459호,,제2소위원회,㈜앵커노드,제34조(개인정보 유출등의 통지·신고),시정명령,,,https://datalaw.kr/sanctions/#d-2026-222-459,https://www.pipc.go.kr/np/default/agenda.do?op=view&mCode=E030010000&idxId=2026-0896,not_in_labels
 2026-10-28,제2026-221-446호,,제2소위원회,한국제품안전관리원,제29조(안전조치의무),과태료; 공표 1년,,"6,300,000",https://datalaw.kr/sanctions/#d-2026-221-446,https://www.pipc.go.kr/np/default/agenda.do?op=view&mCode=E030010000&idxId=2026-0849,not_in_labels
 2026-10-28,제2026-221-445호,,제2소위원회,한국방송공사,제29조(안전조치의무),과태료; 공표 1년,,"10,800,000",https://datalaw.kr/sanctions/#d-2026-221-445,https://www.pipc.go.kr/np/default/agenda.do?op=view&mCode=E030010000&idxId=2026-0849,not_in_labels
 2026-10-28,제2026-221-444호,,제2소위원회,국토교통부,제29조(안전조치의무),과징금; 공표 1년,"29,700,000",,https://datalaw.kr/sanctions/#d-2026-221-444,https://www.pipc.go.kr/np/default/agenda.do?op=view&mCode=E030010000&idxId=2026-0849,not_in_labels
