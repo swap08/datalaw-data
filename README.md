@@ -75,8 +75,8 @@ Suggested form:
 version DOI, and a concept DOI resolves to the latest version. A DOI is a fixed, resolvable
 identifier, which is what a footnote in a paper needs — a live URL is not.
 
-> Lee, Hyunsub. *Korean data-protection enforcement datasets.* Version 2026.09.12. Zenodo.
-> https://doi.org/10.5281/zenodo.22722237
+> Lee, Hyunsub. *Korean data-protection enforcement datasets.* Version 2026.12.10. Zenodo.
+> https://doi.org/10.5281/zenodo.25016852
 
 Two DOIs exist and they do different jobs. Cite the **version DOI** above when your work has to
 stay checkable — it resolves to this exact release and its contents never change. Use the
@@ -124,7 +124,7 @@ CSV 한 행만으로 법적 결론을 추론하지 마십시오. 회사가 실�
 셀 수 없으므로 모든 수치가 하한이며, 기계 추출이라 정확성을 보증하지 않습니다. 개별 사건을 근거로
 쓰실 때는 표 마지막 열의 원문 링크를 반드시 확인하십시오.
 
-학술 인용에는 **DOI**를 쓰십시오. 이 판은 `https://doi.org/10.5281/zenodo.22722237`이고,
+학술 인용에는 **DOI**를 쓰십시오. 이 판은 `https://doi.org/10.5281/zenodo.25016852`이고,
 항상 최신판을 가리키는 주소는 `https://doi.org/10.5281/zenodo.22722236`입니다.
 
 논문·보고서처럼 나중에 검증되어야 하는 글에서는 날짜가 박힌 아카이브 판
